@@ -18,6 +18,8 @@ Currently awaiting review.
 
 ## Selected projects
 
+- **[Bank Statement Reconciliation](https://github.com/bchkv/bank-statement-reconciliation)** —
+  Reconcile bank exports against statement totals and report monthly spending with Python and PostgreSQL.
 - **[IINA Trim Plugin](https://github.com/bchkv/IINA-Trim-Plugin)** —
   Extract video clips directly in IINA using ffmpeg.
 - **[Anki Simple Batch Plugin](https://github.com/bchkv/anki-simple-batch-plugin)** —
