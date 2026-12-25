@@ -1,10 +1,10 @@
-# Python tools and data projects
+# Python, data and desktop tools
 
-I build tools for checking financial data, automating study tasks and measuring how well models work on real examples.
+I build Python tools for working with data and plugins that automate everyday tasks in Anki and IINA.
 
 - **[Bank statement reconciliation](https://github.com/bchkv/bank-statement-reconciliation)** · Python, PostgreSQL, Docker. Import a statement twice without duplicating transactions, reconcile balances and trace discrepancies. The demo uses 323 synthetic transactions across two accounts.
 - **[Cards GPT for Anki](https://github.com/bchkv/anki-simple-batch-plugin)** · Use OpenAI for text and illustrations, and Phonon for local US English speech synthesis. One text request can process up to 20 notes. [See the audio workflow](https://github.com/bchkv/anki-simple-batch-plugin/blob/main/media/phonon-example.png).
-- **[Calorie Telegram Bot](https://github.com/bchkv/Calorie-Telegram-Bot)** · Log meals from photos and compare estimated calories with reference values. I track both the size and direction of prediction errors.
+- **[Clip Export for IINA](https://github.com/bchkv/IINA-Trim-Plugin)** · Mark the start and end of a clip with `Option+S` while watching a video. The JavaScript plugin uses FFmpeg to export the selection to a file or the clipboard, with optional [480p compression](https://github.com/bchkv/IINA-Trim-Plugin/pull/2).
 
 ## Open source
 
